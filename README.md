@@ -95,4 +95,4 @@ Ikuti langkah-langkah di bawah ini untuk menjalankan aplikasi di komputer lokal 
 ---
 
 ## 📄 Lisensi
-Sistem Pemesanan Cafe ini dibuat untuk tujuan portofolio/tugas akhir dan menggunakan kerangka kerja Laravel yang bersifat *open-sourced* di bawah [Lisensi MIT](https://opensource.org/licenses/MIT).
+Sistem Pemesanan Cafe ini dibuat untuk tujuan Tugas sekaligus portofolio dan menggunakan kerangka kerja Laravel yang bersifat *open-sourced* di bawah [Lisensi MIT](https://opensource.org/licenses/MIT).
